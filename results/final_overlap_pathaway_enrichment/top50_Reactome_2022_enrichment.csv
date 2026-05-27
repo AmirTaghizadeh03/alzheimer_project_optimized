@@ -1,0 +1,31 @@
+Term,Adjusted P-value,Overlap,P-value,Combined Score
+TP53 Regulates Transcription Of Additional Cell Death Genes With Uncertain Roles In P53-Dependent Apoptosis R-HSA-6803205,0.06389389,1/14,0.006283564,973.8925
+Response Of EIF2AK1 (HRI) To Heme Deficiency R-HSA-9648895,0.06389389,1/15,0.006731046,892.0131
+FOXO-mediated Transcription Of Cell Death Genes R-HSA-9614657,0.06389389,1/16,0.00717835,821.7936
+Nuclear Events Stimulated By ALK Signaling In Cancer R-HSA-9725371,0.06389389,1/19,0.008519186,660.9724
+ATF4 Activates Genes In Response To Endoplasmic Reticulum Stress R-HSA-380994,0.07155451,1/27,0.01208689,423.8372
+PERK Regulates Gene Expression R-HSA-381042,0.07155451,1/32,0.0143109,341.7936
+Transcriptional Regulation By VENTX R-HSA-8853884,0.07361397,1/39,0.01741705,265.8413
+TP53 Regulates Transcription Of Cell Death Genes R-HSA-5633008,0.07361397,1/44,0.01963039,227.9335
+Signaling By ALK Fusions And Activated Point Mutants R-HSA-9725370,0.07873161,1/55,0.02448416,171.2057
+Transcriptional Regulation Of Granulopoiesis R-HSA-9616222,0.07873161,1/59,0.02624387,156.3848
+FOXO-mediated Transcription R-HSA-9614085,0.07875856,1/65,0.02887814,137.9583
+Senescence-Associated Secretory Phenotype (SASP) R-HSA-2559582,0.08432567,1/81,0.03587191,103.531
+Transcriptional Regulation Of White Adipocyte Differentiation R-HSA-381340,0.08432567,1/84,0.03717825,98.70145
+Unfolded Protein Response (UPR) R-HSA-381119,0.08432567,1/89,0.03935198,91.46358
+Response Of EIF2AK4 (GCN2) To Amino Acid Deficiency R-HSA-9633012,0.08650742,1/98,0.04325371,80.51615
+Interleukin-4 And Interleukin-13 Signaling R-HSA-6785807,0.08839003,1/107,0.04714135,71.62832
+Cellular Response To Starvation R-HSA-9711097,0.1178701,1/153,0.06679305,44.15085
+Cellular Senescence R-HSA-2559583,0.1197666,1/165,0.07185996,39.79055
+Generic Transcription Pathway R-HSA-212436,0.1522162,2/1190,0.09640357,10.57821
+RNA Polymerase II Transcription R-HSA-73857,0.1708191,2/1312,0.1138794,8.852045
+Gene Expression (Transcription) R-HSA-74160,0.1921566,2/1449,0.1345096,7.345539
+Transcriptional Regulation By TP53 R-HSA-3700989,0.2025034,1/354,0.1485025,13.26228
+Diseases Of Signal Transduction By Growth Factor Receptors And Second Messengers R-HSA-5663202,0.2288183,1/424,0.1754274,10.06463
+Signaling By Interleukins R-HSA-449147,0.232948,1/453,0.1863584,9.078306
+Cytokine Signaling In Immune System R-HSA-1280215,0.3182882,1/702,0.2750424,4.440105
+Cellular Responses To Stress R-HSA-2262752,0.3182882,1/722,0.2817778,4.231637
+Cellular Responses To Stimuli R-HSA-8953897,0.3182882,1/736,0.2864594,4.094056
+Developmental Biology R-HSA-1266738,0.4192217,1/1073,0.3912736,2.070034
+Disease R-HSA-1643685,0.5776653,1/1736,0.5584098,0.7663604
+Immune System R-HSA-168256,0.6014736,1/1943,0.6014736,0.5906036

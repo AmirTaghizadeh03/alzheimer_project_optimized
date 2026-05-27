@@ -1,0 +1,159 @@
+Gene_set	Term	Overlap	P-value	Adjusted P-value	Old P-value	Old Adjusted P-value	Odds Ratio	Combined Score	Genes
+GO_Biological_Process_2021	regulation of cellular macromolecule biosynthetic process (GO:2000112)	3/468	9.626750e-04	3.667260e-02	0	0	2.099570e+01	1.458318e+02	CEBPB;EDF1;NUCKS1
+GO_Biological_Process_2021	regulation of cell differentiation (GO:0045595)	2/156	2.099392e-03	3.667260e-02	0	0	3.680334e+01	2.269333e+02	CEBPB;BCL6
+GO_Biological_Process_2021	cellular response to starvation (GO:0009267)	2/158	2.152738e-03	3.667260e-02	0	0	3.632784e+01	2.230898e+02	CEBPB;GAS2L1
+GO_Biological_Process_2021	regulation of germinal center formation (GO:0002634)	1/5	2.248161e-03	3.667260e-02	0	0	6.245938e+02	3.808550e+03	BCL6
+GO_Biological_Process_2021	positive regulation by host of viral genome replication (GO:0044829)	1/5	2.248161e-03	3.667260e-02	0	0	6.245938e+02	3.808550e+03	NUCKS1
+GO_Biological_Process_2021	protein localization to microtubule end (GO:1905725)	1/5	2.248161e-03	3.667260e-02	0	0	6.245938e+02	3.808550e+03	GAS2L1
+GO_Biological_Process_2021	protein localization to microtubule plus-end (GO:1904825)	1/5	2.248161e-03	3.667260e-02	0	0	6.245938e+02	3.808550e+03	GAS2L1
+GO_Biological_Process_2021	positive regulation of anion transport (GO:1903793)	1/6	2.697256e-03	3.667260e-02	0	0	4.996500e+02	2.955690e+03	CEBPB
+GO_Biological_Process_2021	cellular response to X-ray (GO:0071481)	1/6	2.697256e-03	3.667260e-02	0	0	4.996500e+02	2.955690e+03	NUCKS1
+GO_Biological_Process_2021	regulation of protein autoubiquitination (GO:1902498)	1/6	2.697256e-03	3.667260e-02	0	0	4.996500e+02	2.955690e+03	SASH1
+GO_Biological_Process_2021	positive regulation of lipopolysaccharide-mediated signaling pathway (GO:0031666)	1/7	3.146172e-03	3.667260e-02	0	0	4.163542e+02	2.398853e+03	SASH1
+GO_Biological_Process_2021	negative regulation of B cell apoptotic process (GO:0002903)	1/8	3.594909e-03	3.667260e-02	0	0	3.568571e+02	2.008476e+03	BCL6
+GO_Biological_Process_2021	regulation of myeloid leukocyte differentiation (GO:0002761)	1/8	3.594909e-03	3.667260e-02	0	0	3.568571e+02	2.008476e+03	CEBPB
+GO_Biological_Process_2021	regulation of protein K63-linked ubiquitination (GO:1900044)	1/8	3.594909e-03	3.667260e-02	0	0	3.568571e+02	2.008476e+03	SASH1
+GO_Biological_Process_2021	estrogen biosynthetic process (GO:0006703)	1/9	4.043466e-03	3.667260e-02	0	0	3.122344e+02	1.720615e+03	HSD17B7
+GO_Biological_Process_2021	negative regulation of lymphocyte apoptotic process (GO:0070229)	1/10	4.491844e-03	3.667260e-02	0	0	2.775278e+02	1.500174e+03	BCL6
+GO_Biological_Process_2021	endothelium development (GO:0003158)	1/10	4.491844e-03	3.667260e-02	0	0	2.775278e+02	1.500174e+03	EDF1
+GO_Biological_Process_2021	positive regulation of transcription from RNA polymerase II promoter in response to endoplasmic reticulum stress (GO:1990440)	1/11	4.940043e-03	3.667260e-02	0	0	2.497625e+02	1.326334e+03	CEBPB
+GO_Biological_Process_2021	positive regulation by host of viral process (GO:0044794)	1/11	4.940043e-03	3.667260e-02	0	0	2.497625e+02	1.326334e+03	NUCKS1
+GO_Biological_Process_2021	actin crosslink formation (GO:0051764)	1/12	5.388063e-03	3.667260e-02	0	0	2.270455e+02	1.185988e+03	GAS2L1
+GO_Biological_Process_2021	cellular response to thyroid hormone stimulus (GO:0097067)	1/12	5.388063e-03	3.667260e-02	0	0	2.270455e+02	1.185988e+03	GAS2L1
+GO_Biological_Process_2021	regulation of B cell apoptotic process (GO:0002902)	1/12	5.388063e-03	3.667260e-02	0	0	2.270455e+02	1.185988e+03	BCL6
+GO_Biological_Process_2021	response to thyroid hormone (GO:0097066)	1/13	5.835903e-03	3.667260e-02	0	0	2.081146e+02	1.070484e+03	GAS2L1
+GO_Biological_Process_2021	ovarian follicle development (GO:0001541)	1/14	6.283564e-03	3.667260e-02	0	0	1.920962e+02	9.738925e+02	CEBPB
+GO_Biological_Process_2021	response to X-ray (GO:0010165)	1/14	6.283564e-03	3.667260e-02	0	0	1.920962e+02	9.738925e+02	NUCKS1
+GO_Biological_Process_2021	positive regulation of regulatory T cell differentiation (GO:0045591)	1/14	6.283564e-03	3.667260e-02	0	0	1.920962e+02	9.738925e+02	BCL6
+GO_Biological_Process_2021	endothelial cell differentiation (GO:0045446)	1/14	6.283564e-03	3.667260e-02	0	0	1.920962e+02	9.738925e+02	EDF1
+GO_Biological_Process_2021	acute-phase response (GO:0006953)	1/15	6.731046e-03	3.667260e-02	0	0	1.783661e+02	8.920131e+02	CEBPB
+GO_Biological_Process_2021	modulation by host of viral genome replication (GO:0044827)	1/15	6.731046e-03	3.667260e-02	0	0	1.783661e+02	8.920131e+02	NUCKS1
+GO_Biological_Process_2021	positive regulation by host of viral transcription (GO:0043923)	1/16	7.178350e-03	3.780598e-02	0	0	1.664667e+02	8.217936e+02	NUCKS1
+GO_Biological_Process_2021	positive regulation of interleukin-4 production (GO:0032753)	1/18	8.072419e-03	4.114330e-02	0	0	1.468676e+02	7.077996e+02	CEBPB
+GO_Biological_Process_2021	regulation of epithelial cell differentiation (GO:0030856)	1/19	8.519186e-03	4.206348e-02	0	0	1.387014e+02	6.609724e+02	CEBPB
+GO_Biological_Process_2021	androgen metabolic process (GO:0008209)	1/21	9.412182e-03	4.246383e-02	0	0	1.248187e+02	5.823731e+02	HSD17B7
+GO_Biological_Process_2021	regulation of lipopolysaccharide-mediated signaling pathway (GO:0031664)	1/21	9.412182e-03	4.246383e-02	0	0	1.248187e+02	5.823731e+02	SASH1
+GO_Biological_Process_2021	female gonad development (GO:0008585)	1/22	9.858413e-03	4.246383e-02	0	0	1.188690e+02	5.491073e+02	CEBPB
+GO_Biological_Process_2021	regulation of gene expression (GO:0010468)	3/1079	1.029278e-02	4.246383e-02	0	0	8.789498e+00	4.022349e+01	CEBPB;BCL6;EDF1
+GO_Biological_Process_2021	positive regulation of JUN kinase activity (GO:0043507)	1/23	1.030446e-02	4.246383e-02	0	0	1.134602e+02	5.191007e+02	SASH1
+GO_Biological_Process_2021	regulation of interleukin-4 production (GO:0032673)	1/23	1.030446e-02	4.246383e-02	0	0	1.134602e+02	5.191007e+02	CEBPB
+GO_Biological_Process_2021	positive regulation of transcription from RNA polymerase II promoter in response to stress (GO:0036003)	1/24	1.075034e-02	4.246383e-02	0	0	1.085217e+02	4.919093e+02	CEBPB
+GO_Biological_Process_2021	positive regulation of p38MAPK cascade (GO:1900745)	1/24	1.075034e-02	4.246383e-02	0	0	1.085217e+02	4.919093e+02	SASH1
+GO_Biological_Process_2021	regulation of regulatory T cell differentiation (GO:0045589)	1/26	1.164155e-02	4.379440e-02	0	0	9.983000e+01	4.445604e+02	BCL6
+GO_Biological_Process_2021	regulation of biomineral tissue development (GO:0070167)	1/26	1.164155e-02	4.379440e-02	0	0	9.983000e+01	4.445604e+02	CEBPB
+GO_Biological_Process_2021	acute inflammatory response (GO:0002526)	1/27	1.208689e-02	4.400140e-02	0	0	9.598558e+01	4.238372e+02	CEBPB
+GO_Biological_Process_2021	regulation of transcription, DNA-templated (GO:0006355)	4/2244	1.250821e-02	4.400140e-02	0	0	6.339643e+00	2.777632e+01	CEBPB;BCL6;EDF1;NUCKS1
+GO_Biological_Process_2021	regulation of microtubule polymerization or depolymerization (GO:0031110)	1/28	1.253205e-02	4.400140e-02	0	0	9.242593e+01	4.047762e+02	GAS2L1
+GO_Biological_Process_2021	intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress (GO:0070059)	1/29	1.297703e-02	4.413610e-02	0	0	8.912054e+01	3.871908e+02	CEBPB
+GO_Biological_Process_2021	estrogen metabolic process (GO:0008210)	1/30	1.342183e-02	4.413610e-02	0	0	8.604310e+01	3.709209e+02	HSD17B7
+GO_Biological_Process_2021	steroid hormone biosynthetic process (GO:0120178)	1/31	1.386645e-02	4.413610e-02	0	0	8.317083e+01	3.558283e+02	HSD17B7
+GO_Biological_Process_2021	liver development (GO:0001889)	1/32	1.431090e-02	4.413610e-02	0	0	8.048387e+01	3.417936e+02	CEBPB
+GO_Biological_Process_2021	modulation by host of symbiont process (GO:0051851)	1/32	1.431090e-02	4.413610e-02	0	0	8.048387e+01	3.417936e+02	NUCKS1
+GO_Biological_Process_2021	regulation of nucleic acid-templated transcription (GO:1903506)	2/430	1.502217e-02	4.413610e-02	0	0	1.305941e+01	5.482639e+01	CEBPB;EDF1
+GO_Biological_Process_2021	positive regulation of DNA binding (GO:0043388)	1/34	1.519926e-02	4.413610e-02	0	0	7.559848e+01	3.164937e+02	EDF1
+GO_Biological_Process_2021	secondary alcohol biosynthetic process (GO:1902653)	1/34	1.519926e-02	4.413610e-02	0	0	7.559848e+01	3.164937e+02	HSD17B7
+GO_Biological_Process_2021	negative regulation of T cell proliferation (GO:0042130)	1/35	1.564317e-02	4.413610e-02	0	0	7.337132e+01	3.050575e+02	CEBPB
+GO_Biological_Process_2021	cholesterol biosynthetic process (GO:0006695)	1/35	1.564317e-02	4.413610e-02	0	0	7.337132e+01	3.050575e+02	HSD17B7
+GO_Biological_Process_2021	regulation of JUN kinase activity (GO:0043506)	1/35	1.564317e-02	4.413610e-02	0	0	7.337132e+01	3.050575e+02	SASH1
+GO_Biological_Process_2021	regulation of osteoclast differentiation (GO:0045670)	1/36	1.608691e-02	4.426803e-02	0	0	7.127143e+01	2.943331e+02	CEBPB
+GO_Biological_Process_2021	regulation of microtubule cytoskeleton organization (GO:0070507)	1/37	1.653047e-02	4.426803e-02	0	0	6.928819e+01	2.842583e+02	GAS2L1
+GO_Biological_Process_2021	regulation of p38MAPK cascade (GO:1900744)	1/37	1.653047e-02	4.426803e-02	0	0	6.928819e+01	2.842583e+02	SASH1
+GO_Biological_Process_2021	sterol biosynthetic process (GO:0016126)	1/38	1.697384e-02	4.438538e-02	0	0	6.741216e+01	2.747775e+02	HSD17B7
+GO_Biological_Process_2021	replication fork processing (GO:0031297)	1/39	1.741705e-02	4.438538e-02	0	0	6.563487e+01	2.658413e+02	NUCKS1
+GO_Biological_Process_2021	negative regulation of lymphocyte proliferation (GO:0050672)	1/39	1.741705e-02	4.438538e-02	0	0	6.563487e+01	2.658413e+02	CEBPB
+GO_Biological_Process_2021	positive regulation of biomineral tissue development (GO:0070169)	1/41	1.830292e-02	4.507820e-02	0	0	6.234687e+01	2.494308e+02	CEBPB
+GO_Biological_Process_2021	DNA-dependent DNA replication maintenance of fidelity (GO:0045005)	1/43	1.918808e-02	4.507820e-02	0	0	5.937202e+01	2.347253e+02	NUCKS1
+GO_Biological_Process_2021	cellular glucose homeostasis (GO:0001678)	1/43	1.918808e-02	4.507820e-02	0	0	5.937202e+01	2.347253e+02	NUCKS1
+GO_Biological_Process_2021	positive regulation of T cell differentiation (GO:0045582)	1/43	1.918808e-02	4.507820e-02	0	0	5.937202e+01	2.347253e+02	BCL6
+GO_Biological_Process_2021	microtubule bundle formation (GO:0001578)	1/45	2.007253e-02	4.507820e-02	0	0	5.666761e+01	2.214799e+02	GAS2L1
+GO_Biological_Process_2021	negative regulation of T cell activation (GO:0050868)	1/45	2.007253e-02	4.507820e-02	0	0	5.666761e+01	2.214799e+02	CEBPB
+GO_Biological_Process_2021	regulation of insulin receptor signaling pathway (GO:0046626)	1/45	2.007253e-02	4.507820e-02	0	0	5.666761e+01	2.214799e+02	NUCKS1
+GO_Biological_Process_2021	positive regulation of response to biotic stimulus (GO:0002833)	1/45	2.007253e-02	4.507820e-02	0	0	5.666761e+01	2.214799e+02	SASH1
+GO_Biological_Process_2021	regulation of DNA metabolic process (GO:0051052)	1/46	2.051449e-02	4.507820e-02	0	0	5.540556e+01	2.153406e+02	NUCKS1
+GO_Biological_Process_2021	positive regulation of nucleic acid-templated transcription (GO:1903508)	2/511	2.082380e-02	4.507820e-02	0	0	1.093573e+01	4.233941e+01	CEBPB;EDF1
+GO_Biological_Process_2021	regulation of DNA binding (GO:0051101)	1/47	2.095627e-02	4.507820e-02	0	0	5.419837e+01	2.094939e+02	EDF1
+GO_Biological_Process_2021	cellular response to ionizing radiation (GO:0071479)	1/48	2.139788e-02	4.507820e-02	0	0	5.304255e+01	2.039202e+02	NUCKS1
+GO_Biological_Process_2021	negative regulation of mitotic cell cycle (GO:0045930)	1/48	2.139788e-02	4.507820e-02	0	0	5.304255e+01	2.039202e+02	BCL6
+GO_Biological_Process_2021	positive regulation of fat cell differentiation (GO:0045600)	1/51	2.272163e-02	4.662361e-02	0	0	4.985250e+01	1.886637e+02	CEBPB
+GO_Biological_Process_2021	regulation of epithelial cell migration (GO:0010632)	1/51	2.272163e-02	4.662361e-02	0	0	4.985250e+01	1.886637e+02	SASH1
+GO_Biological_Process_2021	positive regulation of NIK/NF-kappaB signaling (GO:1901224)	1/53	2.360325e-02	4.720651e-02	0	0	4.793029e+01	1.795646e+02	SASH1
+GO_Biological_Process_2021	regulation of DNA replication (GO:0006275)	1/53	2.360325e-02	4.720651e-02	0	0	4.793029e+01	1.795646e+02	NUCKS1
+GO_Biological_Process_2021	interstrand cross-link repair (GO:0036297)	1/55	2.448416e-02	4.835623e-02	0	0	4.615046e+01	1.712057e+02	NUCKS1
+GO_Biological_Process_2021	regulation of DNA-templated transcription, initiation (GO:2000142)	1/61	2.712266e-02	5.290594e-02	0	0	4.152292e+01	1.497892e+02	CEBPB
+GO_Biological_Process_2021	regulation of transcription initiation from RNA polymerase II promoter (GO:0060260)	1/64	2.843953e-02	5.479813e-02	0	0	3.953968e+01	1.407603e+02	CEBPB
+GO_Biological_Process_2021	cellular response to nutrient levels (GO:0031669)	1/66	2.931657e-02	5.580744e-02	0	0	3.831923e+01	1.352517e+02	GAS2L1
+GO_Biological_Process_2021	regulation of translational initiation (GO:0006446)	1/68	3.019289e-02	5.679140e-02	0	0	3.717164e+01	1.301063e+02	CEBPB
+GO_Biological_Process_2021	positive regulation of MAP kinase activity (GO:0043406)	1/69	3.063080e-02	5.693724e-02	0	0	3.662316e+01	1.276592e+02	SASH1
+GO_Biological_Process_2021	cellular response to amino acid starvation (GO:0034198)	1/74	3.281766e-02	5.981131e-02	0	0	3.410616e+01	1.165335e+02	CEBPB
+GO_Biological_Process_2021	response to amino acid starvation (GO:1990928)	1/75	3.325451e-02	5.981131e-02	0	0	3.364358e+01	1.145081e+02	CEBPB
+GO_Biological_Process_2021	cellular response to hormone stimulus (GO:0032870)	1/76	3.369118e-02	5.981131e-02	0	0	3.319333e+01	1.125426e+02	GAS2L1
+GO_Biological_Process_2021	regulation of T cell proliferation (GO:0042129)	1/76	3.369118e-02	5.981131e-02	0	0	3.319333e+01	1.125426e+02	CEBPB
+GO_Biological_Process_2021	cholesterol metabolic process (GO:0008203)	1/77	3.412768e-02	5.991304e-02	0	0	3.275493e+01	1.106346e+02	HSD17B7
+GO_Biological_Process_2021	recombinational repair (GO:0000725)	1/79	3.500015e-02	6.020329e-02	0	0	3.191186e+01	1.069814e+02	NUCKS1
+GO_Biological_Process_2021	regulation of fat cell differentiation (GO:0045598)	1/80	3.543612e-02	6.020329e-02	0	0	3.150633e+01	1.052319e+02	CEBPB
+GO_Biological_Process_2021	regulation of NIK/NF-kappaB signaling (GO:1901222)	1/80	3.543612e-02	6.020329e-02	0	0	3.150633e+01	1.052319e+02	SASH1
+GO_Biological_Process_2021	negative regulation of transcription by RNA polymerase II (GO:0000122)	2/684	3.584566e-02	6.025122e-02	0	0	8.089233e+00	2.692528e+01	CEBPB;BCL6
+GO_Biological_Process_2021	regulation of defense response (GO:0031347)	1/83	3.674298e-02	6.110937e-02	0	0	3.034909e+01	1.002676e+02	BCL6
+GO_Biological_Process_2021	glucose homeostasis (GO:0042593)	1/86	3.804827e-02	6.197553e-02	0	0	2.927353e+01	9.569223e+01	NUCKS1
+GO_Biological_Process_2021	positive regulation of endothelial cell migration (GO:0010595)	1/86	3.804827e-02	6.197553e-02	0	0	2.927353e+01	9.569223e+01	SASH1
+GO_Biological_Process_2021	regulation of endothelial cell migration (GO:0010594)	1/89	3.935198e-02	6.344503e-02	0	0	2.827131e+01	9.146358e+01	SASH1
+GO_Biological_Process_2021	positive regulation of binding (GO:0051099)	1/90	3.978620e-02	6.349717e-02	0	0	2.795225e+01	9.012462e+01	EDF1
+GO_Biological_Process_2021	regulation of lipid metabolic process (GO:0019216)	1/92	4.065413e-02	6.423352e-02	0	0	2.733516e+01	8.754510e+01	EDF1
+GO_Biological_Process_2021	positive regulation of epithelial cell migration (GO:0010634)	1/94	4.152135e-02	6.495419e-02	0	0	2.674462e+01	8.508929e+01	SASH1
+GO_Biological_Process_2021	double-strand break repair via homologous recombination (GO:0000724)	1/97	4.282088e-02	6.568640e-02	0	0	2.590495e+01	8.161948e+01	NUCKS1
+GO_Biological_Process_2021	positive regulation of cold-induced thermogenesis (GO:0120162)	1/97	4.282088e-02	6.568640e-02	0	0	2.590495e+01	8.161948e+01	CEBPB
+GO_Biological_Process_2021	positive regulation of stress-activated MAPK cascade (GO:0032874)	1/99	4.368636e-02	6.636967e-02	0	0	2.537372e+01	7.943801e+01	SASH1
+GO_Biological_Process_2021	epithelial cell differentiation (GO:0030855)	1/101	4.455115e-02	6.642392e-02	0	0	2.486375e+01	7.735404e+01	EDF1
+GO_Biological_Process_2021	intrinsic apoptotic signaling pathway (GO:0097193)	1/102	4.498329e-02	6.642392e-02	0	0	2.461634e+01	7.634669e+01	CEBPB
+GO_Biological_Process_2021	positive regulation of vasculature development (GO:1904018)	1/102	4.498329e-02	6.642392e-02	0	0	2.461634e+01	7.634669e+01	SASH1
+GO_Biological_Process_2021	steroid metabolic process (GO:0008202)	1/104	4.584703e-02	6.707251e-02	0	0	2.413592e+01	7.439765e+01	HSD17B7
+GO_Biological_Process_2021	chromosome organization (GO:0051276)	1/106	4.671008e-02	6.770819e-02	0	0	2.367381e+01	7.253171e+01	NUCKS1
+GO_Biological_Process_2021	regulation of protein ubiquitination (GO:0031396)	1/109	4.800336e-02	6.894224e-02	0	0	2.301273e+01	6.987780e+01	SASH1
+GO_Biological_Process_2021	response to endoplasmic reticulum stress (GO:0034976)	1/110	4.843410e-02	6.894224e-02	0	0	2.280046e+01	6.902955e+01	CEBPB
+GO_Biological_Process_2021	positive regulation of metabolic process (GO:0009893)	1/113	4.972530e-02	7.014819e-02	0	0	2.218638e+01	6.658670e+01	CEBPB
+GO_Biological_Process_2021	positive regulation of angiogenesis (GO:0045766)	1/116	5.101494e-02	7.133062e-02	0	0	2.160435e+01	6.428669e+01	SASH1
+GO_Biological_Process_2021	regulation of cellular response to stress (GO:0080135)	1/118	5.187383e-02	7.189531e-02	0	0	2.123291e+01	6.282691e+01	CEBPB
+GO_Biological_Process_2021	regulation of anatomical structure morphogenesis (GO:0022603)	1/123	5.401804e-02	7.421609e-02	0	0	2.035758e+01	5.941232e+01	BCL6
+GO_Biological_Process_2021	negative regulation of cell growth (GO:0030308)	1/126	5.530250e-02	7.468201e-02	0	0	1.986600e+01	5.751082e+01	BCL6
+GO_Biological_Process_2021	negative regulation of growth (GO:0045926)	1/126	5.530250e-02	7.468201e-02	0	0	1.986600e+01	5.751082e+01	BCL6
+GO_Biological_Process_2021	regulation of response to external stimulus (GO:0032101)	1/130	5.701270e-02	7.569754e-02	0	0	1.924612e+01	5.513016e+01	BCL6
+GO_Biological_Process_2021	regulation of primary metabolic process (GO:0080090)	1/130	5.701270e-02	7.569754e-02	0	0	1.924612e+01	5.513016e+01	EDF1
+GO_Biological_Process_2021	positive regulation of response to external stimulus (GO:0032103)	1/139	6.085059e-02	8.011995e-02	0	0	1.798279e+01	5.033983e+01	SASH1
+GO_Biological_Process_2021	chromatin organization (GO:0006325)	1/142	6.212680e-02	8.112425e-02	0	0	1.759752e+01	4.889607e+01	NUCKS1
+GO_Biological_Process_2021	negative regulation of transcription, DNA-templated (GO:0045892)	2/948	6.474609e-02	8.385150e-02	0	0	5.752039e+00	1.574495e+01	CEBPB;BCL6
+GO_Biological_Process_2021	regulation of cytokine production (GO:0001817)	1/150	6.552249e-02	8.416710e-02	0	0	1.664597e+01	4.536630e+01	BCL6
+GO_Biological_Process_2021	actin filament organization (GO:0007015)	1/152	6.636970e-02	8.456785e-02	0	0	1.642384e+01	4.454991e+01	GAS2L1
+GO_Biological_Process_2021	regulation of transcription by RNA polymerase II (GO:0006357)	3/2206	6.766215e-02	8.552496e-02	0	0	4.037222e+00	1.087316e+01	CEBPB;BCL6;NUCKS1
+GO_Biological_Process_2021	double-strand break repair (GO:0006302)	1/164	7.143866e-02	8.958181e-02	0	0	1.520552e+01	4.012610e+01	NUCKS1
+GO_Biological_Process_2021	defense response to bacterium (GO:0042742)	1/176	7.648313e-02	9.492640e-02	0	0	1.415429e+01	3.638621e+01	CEBPB
+GO_Biological_Process_2021	positive regulation of developmental process (GO:0051094)	1/177	7.690240e-02	9.492640e-02	0	0	1.407315e+01	3.610071e+01	CEBPB
+GO_Biological_Process_2021	regulation of immune response (GO:0050776)	1/179	7.774044e-02	9.521697e-02	0	0	1.391362e+01	3.554068e+01	BCL6
+GO_Biological_Process_2021	regulation of programmed cell death (GO:0043067)	1/194	8.400418e-02	1.020974e-01	0	0	1.282254e+01	3.176000e+01	BCL6
+GO_Biological_Process_2021	regulation of signal transduction (GO:0009966)	1/198	8.566811e-02	1.033249e-01	0	0	1.255964e+01	3.086250e+01	NUCKS1
+GO_Biological_Process_2021	regulation of angiogenesis (GO:0045765)	1/203	8.774424e-02	1.050272e-01	0	0	1.224567e+01	2.979774e+01	SASH1
+GO_Biological_Process_2021	regulation of inflammatory response (GO:0050727)	1/206	8.898791e-02	1.057150e-01	0	0	1.206463e+01	2.918742e+01	BCL6
+GO_Biological_Process_2021	regulation of cell growth (GO:0001558)	1/217	9.353515e-02	1.102877e-01	0	0	1.144387e+01	2.711530e+01	BCL6
+GO_Biological_Process_2021	positive regulation of transcription, DNA-templated (GO:0045893)	2/1183	9.542914e-02	1.116874e-01	0	0	4.550623e+00	1.069110e+01	CEBPB;EDF1
+GO_Biological_Process_2021	inflammatory response (GO:0006954)	1/230	9.888313e-02	1.148789e-01	0	0	1.078712e+01	2.495941e+01	CEBPB
+GO_Biological_Process_2021	positive regulation of signal transduction (GO:0009967)	1/252	1.078697e-01	1.244045e-01	0	0	9.830677e+00	2.189126e+01	SASH1
+GO_Biological_Process_2021	positive regulation of cell differentiation (GO:0045597)	1/258	1.103067e-01	1.262932e-01	0	0	9.598249e+00	2.115925e+01	CEBPB
+GO_Biological_Process_2021	regulation of protein phosphorylation (GO:0001932)	1/266	1.135469e-01	1.290677e-01	0	0	9.304717e+00	2.024278e+01	CEBPB
+GO_Biological_Process_2021	positive regulation of programmed cell death (GO:0043068)	1/286	1.216014e-01	1.372359e-01	0	0	8.642982e+00	1.821082e+01	BCL6
+GO_Biological_Process_2021	regulation of cell cycle (GO:0051726)	1/296	1.256042e-01	1.406454e-01	0	0	8.345763e+00	1.731428e+01	GAS2L1
+GO_Biological_Process_2021	DNA repair (GO:0006281)	1/298	1.264028e-01	1.406454e-01	0	0	8.288721e+00	1.714341e+01	NUCKS1
+GO_Biological_Process_2021	positive regulation of apoptotic process (GO:0043065)	1/310	1.311809e-01	1.449412e-01	0	0	7.961974e+00	1.617219e+01	BCL6
+GO_Biological_Process_2021	protein polyubiquitination (GO:0000209)	1/314	1.327684e-01	1.456765e-01	0	0	7.858626e+00	1.586773e+01	SASH1
+GO_Biological_Process_2021	positive regulation of cytokine production (GO:0001819)	1/335	1.410607e-01	1.537076e-01	0	0	7.356662e+00	1.440850e+01	CEBPB
+GO_Biological_Process_2021	positive regulation of multicellular organismal process (GO:0051240)	1/345	1.449846e-01	1.569011e-01	0	0	7.139172e+00	1.378665e+01	CEBPB
+GO_Biological_Process_2021	cellular response to DNA damage stimulus (GO:0006974)	1/350	1.469406e-01	1.579361e-01	0	0	7.035100e+00	1.349140e+01	BCL6
+GO_Biological_Process_2021	regulation of cell migration (GO:0030334)	1/408	1.693407e-01	1.807827e-01	0	0	6.014742e+00	1.068123e+01	SASH1
+GO_Biological_Process_2021	negative regulation of nucleic acid-templated transcription (GO:1903507)	1/464	1.904708e-01	2.019758e-01	0	0	5.272138e+00	8.742556e+00	BCL6
+GO_Biological_Process_2021	cellular response to cytokine stimulus (GO:0071345)	1/482	1.971604e-01	2.076756e-01	0	0	5.070166e+00	8.232620e+00	BCL6
+GO_Biological_Process_2021	protein ubiquitination (GO:0016567)	1/525	2.129426e-01	2.228141e-01	0	0	4.643845e+00	7.182787e+00	SASH1
+GO_Biological_Process_2021	positive regulation of intracellular signal transduction (GO:1902533)	1/546	2.205495e-01	2.281294e-01	0	0	4.460092e+00	6.742022e+00	SASH1
+GO_Biological_Process_2021	negative regulation of cellular macromolecule biosynthetic process (GO:2000113)	1/547	2.209101e-01	2.281294e-01	0	0	4.451694e+00	6.722056e+00	BCL6
+GO_Biological_Process_2021	negative regulation of cellular process (GO:0048523)	1/566	2.277333e-01	2.336485e-01	0	0	4.297788e+00	6.358921e+00	BCL6
+GO_Biological_Process_2021	cytokine-mediated signaling pathway (GO:0019221)	1/621	2.471863e-01	2.519706e-01	0	0	3.905444e+00	5.458298e+00	BCL6
+GO_Biological_Process_2021	regulation of apoptotic process (GO:0042981)	1/742	2.884575e-01	2.921557e-01	0	0	3.247301e+00	4.037069e+00	BCL6
+GO_Biological_Process_2021	regulation of cell population proliferation (GO:0042127)	1/764	2.957413e-01	2.976250e-01	0	0	3.150066e+00	3.837631e+00	BCL6
+GO_Biological_Process_2021	positive regulation of transcription by RNA polymerase II (GO:0045944)	1/908	3.418028e-01	3.418028e-01	0	0	2.630099e+00	2.823468e+00	CEBPB

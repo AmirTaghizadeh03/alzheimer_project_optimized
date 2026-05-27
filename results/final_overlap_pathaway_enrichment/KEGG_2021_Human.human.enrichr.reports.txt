@@ -1,0 +1,10 @@
+Gene_set	Term	Overlap	P-value	Adjusted P-value	Old P-value	Old Adjusted P-value	Odds Ratio	Combined Score	Genes
+KEGG_2021_Human	Transcriptional misregulation in cancer	2/192	3.157323e-03	2.841591e-02	0	0	2.977594e+01	1.714508e+02	CEBPB;BCL6
+KEGG_2021_Human	Steroid biosynthesis	1/20	8.965773e-03	4.034598e-02	0	0	1.313947e+02	6.194396e+02	HSD17B7
+KEGG_2021_Human	Ovarian steroidogenesis	1/51	2.272163e-02	6.102599e-02	0	0	4.985250e+01	1.886637e+02	HSD17B7
+KEGG_2021_Human	Steroid hormone biosynthesis	1/61	2.712266e-02	6.102599e-02	0	0	4.152292e+01	1.497892e+02	HSD17B7
+KEGG_2021_Human	IL-17 signaling pathway	1/94	4.152135e-02	7.385120e-02	0	0	2.674462e+01	8.508929e+01	CEBPB
+KEGG_2021_Human	TNF signaling pathway	1/112	4.929507e-02	7.385120e-02	0	0	2.238739e+01	6.738449e+01	CEBPB
+KEGG_2021_Human	FoxO signaling pathway	1/131	5.743982e-02	7.385120e-02	0	0	1.909712e+01	5.456079e+01	BCL6
+KEGG_2021_Human	Tuberculosis	1/180	7.815920e-02	8.792910e-02	0	0	1.383520e+01	3.526602e+01	CEBPB
+KEGG_2021_Human	Chemical carcinogenesis	1/239	1.025691e-01	1.025691e-01	0	0	1.037447e+01	2.362494e+01	BCL6

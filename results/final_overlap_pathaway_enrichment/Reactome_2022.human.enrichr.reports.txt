@@ -1,0 +1,31 @@
+Gene_set	Term	Overlap	P-value	Adjusted P-value	Old P-value	Old Adjusted P-value	Odds Ratio	Combined Score	Genes
+Reactome_2022	TP53 Regulates Transcription Of Additional Cell Death Genes With Uncertain Roles In P53-Dependent Apoptosis R-HSA-6803205	1/14	6.283564e-03	6.389389e-02	0	0	1.920962e+02	9.738925e+02	BCL6
+Reactome_2022	Response Of EIF2AK1 (HRI) To Heme Deficiency R-HSA-9648895	1/15	6.731046e-03	6.389389e-02	0	0	1.783661e+02	8.920131e+02	CEBPB
+Reactome_2022	FOXO-mediated Transcription Of Cell Death Genes R-HSA-9614657	1/16	7.178350e-03	6.389389e-02	0	0	1.664667e+02	8.217936e+02	BCL6
+Reactome_2022	Nuclear Events Stimulated By ALK Signaling In Cancer R-HSA-9725371	1/19	8.519186e-03	6.389389e-02	0	0	1.387014e+02	6.609724e+02	CEBPB
+Reactome_2022	ATF4 Activates Genes In Response To Endoplasmic Reticulum Stress R-HSA-380994	1/27	1.208689e-02	7.155451e-02	0	0	9.598558e+01	4.238372e+02	CEBPB
+Reactome_2022	PERK Regulates Gene Expression R-HSA-381042	1/32	1.431090e-02	7.155451e-02	0	0	8.048387e+01	3.417936e+02	CEBPB
+Reactome_2022	Transcriptional Regulation By VENTX R-HSA-8853884	1/39	1.741705e-02	7.361397e-02	0	0	6.563487e+01	2.658413e+02	CEBPB
+Reactome_2022	TP53 Regulates Transcription Of Cell Death Genes R-HSA-5633008	1/44	1.963039e-02	7.361397e-02	0	0	5.798837e+01	2.279335e+02	BCL6
+Reactome_2022	Signaling By ALK Fusions And Activated Point Mutants R-HSA-9725370	1/55	2.448416e-02	7.873161e-02	0	0	4.615046e+01	1.712057e+02	CEBPB
+Reactome_2022	Transcriptional Regulation Of Granulopoiesis R-HSA-9616222	1/59	2.624387e-02	7.873161e-02	0	0	4.295905e+01	1.563848e+02	CEBPB
+Reactome_2022	FOXO-mediated Transcription R-HSA-9614085	1/65	2.887814e-02	7.875856e-02	0	0	3.891992e+01	1.379583e+02	BCL6
+Reactome_2022	Senescence-Associated Secretory Phenotype (SASP) R-HSA-2559582	1/81	3.587191e-02	8.432567e-02	0	0	3.111094e+01	1.035310e+02	CEBPB
+Reactome_2022	Transcriptional Regulation Of White Adipocyte Differentiation R-HSA-381340	1/84	3.717825e-02	8.432567e-02	0	0	2.998193e+01	9.870145e+01	CEBPB
+Reactome_2022	Unfolded Protein Response (UPR) R-HSA-381119	1/89	3.935198e-02	8.432567e-02	0	0	2.827131e+01	9.146358e+01	CEBPB
+Reactome_2022	Response Of EIF2AK4 (GCN2) To Amino Acid Deficiency R-HSA-9633012	1/98	4.325371e-02	8.650742e-02	0	0	2.563660e+01	8.051615e+01	CEBPB
+Reactome_2022	Interleukin-4 And Interleukin-13 Signaling R-HSA-6785807	1/107	4.714135e-02	8.839003e-02	0	0	2.344929e+01	7.162832e+01	BCL6
+Reactome_2022	Cellular Response To Starvation R-HSA-9711097	1/153	6.679305e-02	1.178701e-01	0	0	1.631497e+01	4.415085e+01	CEBPB
+Reactome_2022	Cellular Senescence R-HSA-2559583	1/165	7.185996e-02	1.197666e-01	0	0	1.511204e+01	3.979055e+01	CEBPB
+Reactome_2022	Generic Transcription Pathway R-HSA-212436	2/1190	9.640357e-02	1.522162e-01	0	0	4.522126e+00	1.057821e+01	CEBPB;BCL6
+Reactome_2022	RNA Polymerase II Transcription R-HSA-73857	2/1312	1.138794e-01	1.708191e-01	0	0	4.074373e+00	8.852045e+00	CEBPB;BCL6
+Reactome_2022	Gene Expression (Transcription) R-HSA-74160	2/1449	1.345096e-01	1.921566e-01	0	0	3.661566e+00	7.345539e+00	CEBPB;BCL6
+Reactome_2022	Transcriptional Regulation By TP53 R-HSA-3700989	1/354	1.485025e-01	2.025034e-01	0	0	6.953966e+00	1.326228e+01	BCL6
+Reactome_2022	Diseases Of Signal Transduction By Growth Factor Receptors And Second Messengers R-HSA-5663202	1/424	1.754274e-01	2.288183e-01	0	0	5.782506e+00	1.006463e+01	CEBPB
+Reactome_2022	Signaling By Interleukins R-HSA-449147	1/453	1.863584e-01	2.329480e-01	0	0	5.403485e+00	9.078306e+00	BCL6
+Reactome_2022	Cytokine Signaling In Immune System R-HSA-1280215	1/702	2.750424e-01	3.182882e-01	0	0	3.439729e+00	4.440105e+00	BCL6
+Reactome_2022	Cellular Responses To Stress R-HSA-2262752	1/722	2.817778e-01	3.182882e-01	0	0	3.340846e+00	4.231637e+00	CEBPB
+Reactome_2022	Cellular Responses To Stimuli R-HSA-8953897	1/736	2.864594e-01	3.182882e-01	0	0	3.274830e+00	4.094056e+00	CEBPB
+Reactome_2022	Developmental Biology R-HSA-1266738	1/1073	3.912736e-01	4.192217e-01	0	0	2.206040e+00	2.070034e+00	CEBPB
+Reactome_2022	Disease R-HSA-1643685	1/1736	5.584098e-01	5.776653e-01	0	0	1.315274e+00	7.663604e-01	CEBPB
+Reactome_2022	Immune System R-HSA-168256	1/1943	6.014736e-01	6.014736e-01	0	0	1.161753e+00	5.906036e-01	BCL6

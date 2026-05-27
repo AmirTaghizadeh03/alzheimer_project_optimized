@@ -1,0 +1,42 @@
+
+============================================================
+Random Forest
+============================================================
+Test ROC-AUC: 0.959
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.91      0.91      0.91        22
+           1       0.89      0.89      0.89        19
+
+    accuracy                           0.90        41
+   macro avg       0.90      0.90      0.90        41
+weighted avg       0.90      0.90      0.90        41
+
+
+Confusion Matrix:
+[[20  2]
+ [ 2 17]]
+
+
+============================================================
+Logistic Regression
+============================================================
+Test ROC-AUC: 0.959
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.90      0.86      0.88        22
+           1       0.85      0.89      0.87        19
+
+    accuracy                           0.88        41
+   macro avg       0.88      0.88      0.88        41
+weighted avg       0.88      0.88      0.88        41
+
+
+Confusion Matrix:
+[[19  3]
+ [ 2 17]]
+

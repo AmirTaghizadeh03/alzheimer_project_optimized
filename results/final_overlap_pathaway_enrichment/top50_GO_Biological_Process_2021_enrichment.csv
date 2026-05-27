@@ -1,0 +1,51 @@
+Term,Adjusted P-value,Overlap,P-value,Combined Score
+regulation of cellular macromolecule biosynthetic process (GO:2000112),0.0366726,3/468,0.000962675,145.8318
+regulation of cell differentiation (GO:0045595),0.0366726,2/156,0.002099392,226.9333
+cellular response to starvation (GO:0009267),0.0366726,2/158,0.002152738,223.0898
+regulation of germinal center formation (GO:0002634),0.0366726,1/5,0.002248161,3808.55
+positive regulation by host of viral genome replication (GO:0044829),0.0366726,1/5,0.002248161,3808.55
+protein localization to microtubule end (GO:1905725),0.0366726,1/5,0.002248161,3808.55
+protein localization to microtubule plus-end (GO:1904825),0.0366726,1/5,0.002248161,3808.55
+positive regulation of anion transport (GO:1903793),0.0366726,1/6,0.002697256,2955.69
+cellular response to X-ray (GO:0071481),0.0366726,1/6,0.002697256,2955.69
+regulation of protein autoubiquitination (GO:1902498),0.0366726,1/6,0.002697256,2955.69
+positive regulation of lipopolysaccharide-mediated signaling pathway (GO:0031666),0.0366726,1/7,0.003146172,2398.853
+negative regulation of B cell apoptotic process (GO:0002903),0.0366726,1/8,0.003594909,2008.476
+regulation of myeloid leukocyte differentiation (GO:0002761),0.0366726,1/8,0.003594909,2008.476
+regulation of protein K63-linked ubiquitination (GO:1900044),0.0366726,1/8,0.003594909,2008.476
+estrogen biosynthetic process (GO:0006703),0.0366726,1/9,0.004043466,1720.615
+negative regulation of lymphocyte apoptotic process (GO:0070229),0.0366726,1/10,0.004491844,1500.174
+endothelium development (GO:0003158),0.0366726,1/10,0.004491844,1500.174
+positive regulation of transcription from RNA polymerase II promoter in response to endoplasmic reticulum stress (GO:1990440),0.0366726,1/11,0.004940043,1326.334
+positive regulation by host of viral process (GO:0044794),0.0366726,1/11,0.004940043,1326.334
+actin crosslink formation (GO:0051764),0.0366726,1/12,0.005388063,1185.988
+cellular response to thyroid hormone stimulus (GO:0097067),0.0366726,1/12,0.005388063,1185.988
+regulation of B cell apoptotic process (GO:0002902),0.0366726,1/12,0.005388063,1185.988
+response to thyroid hormone (GO:0097066),0.0366726,1/13,0.005835903,1070.484
+ovarian follicle development (GO:0001541),0.0366726,1/14,0.006283564,973.8925
+response to X-ray (GO:0010165),0.0366726,1/14,0.006283564,973.8925
+positive regulation of regulatory T cell differentiation (GO:0045591),0.0366726,1/14,0.006283564,973.8925
+endothelial cell differentiation (GO:0045446),0.0366726,1/14,0.006283564,973.8925
+acute-phase response (GO:0006953),0.0366726,1/15,0.006731046,892.0131
+modulation by host of viral genome replication (GO:0044827),0.0366726,1/15,0.006731046,892.0131
+positive regulation by host of viral transcription (GO:0043923),0.03780598,1/16,0.00717835,821.7936
+positive regulation of interleukin-4 production (GO:0032753),0.0411433,1/18,0.008072419,707.7996
+regulation of epithelial cell differentiation (GO:0030856),0.04206348,1/19,0.008519186,660.9724
+androgen metabolic process (GO:0008209),0.04246383,1/21,0.009412182,582.3731
+regulation of lipopolysaccharide-mediated signaling pathway (GO:0031664),0.04246383,1/21,0.009412182,582.3731
+female gonad development (GO:0008585),0.04246383,1/22,0.009858413,549.1073
+regulation of gene expression (GO:0010468),0.04246383,3/1079,0.01029278,40.22349
+positive regulation of JUN kinase activity (GO:0043507),0.04246383,1/23,0.01030446,519.1007
+regulation of interleukin-4 production (GO:0032673),0.04246383,1/23,0.01030446,519.1007
+positive regulation of transcription from RNA polymerase II promoter in response to stress (GO:0036003),0.04246383,1/24,0.01075034,491.9093
+positive regulation of p38MAPK cascade (GO:1900745),0.04246383,1/24,0.01075034,491.9093
+regulation of regulatory T cell differentiation (GO:0045589),0.0437944,1/26,0.01164155,444.5604
+regulation of biomineral tissue development (GO:0070167),0.0437944,1/26,0.01164155,444.5604
+acute inflammatory response (GO:0002526),0.0440014,1/27,0.01208689,423.8372
+"regulation of transcription, DNA-templated (GO:0006355)",0.0440014,4/2244,0.01250821,27.77632
+regulation of microtubule polymerization or depolymerization (GO:0031110),0.0440014,1/28,0.01253205,404.7762
+intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress (GO:0070059),0.0441361,1/29,0.01297703,387.1908
+estrogen metabolic process (GO:0008210),0.0441361,1/30,0.01342183,370.9209
+steroid hormone biosynthetic process (GO:0120178),0.0441361,1/31,0.01386645,355.8283
+liver development (GO:0001889),0.0441361,1/32,0.0143109,341.7936
+modulation by host of symbiont process (GO:0051851),0.0441361,1/32,0.0143109,341.7936

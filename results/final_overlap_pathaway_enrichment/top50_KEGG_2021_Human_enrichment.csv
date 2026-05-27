@@ -1,0 +1,10 @@
+Term,Adjusted P-value,Overlap,P-value,Combined Score
+Transcriptional misregulation in cancer,0.02841591,2/192,0.003157323,171.4508
+Steroid biosynthesis,0.04034598,1/20,0.008965773,619.4396
+Ovarian steroidogenesis,0.06102599,1/51,0.02272163,188.6637
+Steroid hormone biosynthesis,0.06102599,1/61,0.02712266,149.7892
+IL-17 signaling pathway,0.0738512,1/94,0.04152135,85.08929
+TNF signaling pathway,0.0738512,1/112,0.04929507,67.38449
+FoxO signaling pathway,0.0738512,1/131,0.05743982,54.56079
+Tuberculosis,0.0879291,1/180,0.0781592,35.26602
+Chemical carcinogenesis,0.1025691,1/239,0.1025691,23.62494
